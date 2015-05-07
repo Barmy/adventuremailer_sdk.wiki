@@ -17,4 +17,6 @@ L'URL de l'API vous sera communiquée sur demande. Celle-ci peut varier en fonct
 * Le corps de la réponse HTTP est toujours un objet JSON qui comporte au moins 2 attributs *code* et *data*. L'attribut *code* est un entier égal à 0 si l'action s'est déroulée avec succès ou un entier
 
 ## IV. SDK
-Afin de faciliter l'implémentation côté client de l'API, nous vous proposons un SDK 
+Afin de faciliter l'implémentation côté client de l'API, nous vous proposons un SDK à implémenter dans votre projets Web. 
+Il n'est disponible qu'en PHP pour le moment et se télécharge sur ce dépôt. 
+Le SDK permet de réaliser les appels HTTP à l'API plus facilement avec des classes qui contiennent déjà toutes les méthodes disponibles.
