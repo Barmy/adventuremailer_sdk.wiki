@@ -8,5 +8,5 @@ Requiert la sélection d'un message.
 **Exemple SDK** :
 
 <pre>
-$message->setHtml('<html><head>...</body></html>');
+$message->setHtml('&lt;html&gt;...&lt;/html&gt;');
 </pre>
