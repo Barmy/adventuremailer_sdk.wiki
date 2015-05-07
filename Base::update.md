@@ -8,11 +8,7 @@ Requiert la sélection d'une base
 **Exemple SDK** :
 
 `$base->update(array(
-
    'custom1' => 'Prénom', 
-
    'custom2' => 'Nom', 
-
    'custom3' => 'Adresse'
-
 ));`
