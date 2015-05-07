@@ -11,5 +11,5 @@ Requiert la sélection d'un membre
 
 <pre>
 $res = $base->getMemberFieldByName('prenom');
-echo "Prénom : ".$rep['data'];
+echo "Prénom : ".$res['data'];
 </pre>
