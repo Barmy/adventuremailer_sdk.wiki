@@ -16,4 +16,5 @@ L'URL de l'API vous sera communiquée sur demande. Celle-ci peut varier en fonct
 * La réponse HTTP peut contenir un en-tête *Set-Cookie* (notemment la demande d'authentification) qu'il faut conserver côté client et réutiliser aucours d'une même session ou jusqu'à expiration de la session (20 minutes sans appel).
 * Le corps de la réponse HTTP est toujours un objet JSON qui comporte au moins 2 attributs *code* et *data*. L'attribut *code* est un entier égal à 0 si l'action s'est déroulée avec succès ou un entier
 
-
+## IV. SDK
+Afin de faciliter l'implémentation côté client de l'API, nous vous proposons un SDK 
