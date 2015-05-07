@@ -11,4 +11,4 @@ Requiert la sélection d'un membre
 `$base->updateMember(array(
      'custom1' => 'John',
      'custom2' => 'Doe'
-));
+));`
