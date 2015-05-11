@@ -3,7 +3,7 @@ Planifie un nouveau Shoot.
 
 **Paramètres** : 
 * internalName (string)
-* type (string, 'REAL' ou 'TEST')
+* type (string), 'REAL' ou 'TEST'
 * messageId (int)
 * baseId (int)
 * filterId (int)
